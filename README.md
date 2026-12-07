@@ -6,7 +6,7 @@
 
 ## About
 
-IT Systems Engineering apprentice at Hödlmayr, a vehicle logistics company, currently in daily helpdesk and infrastructure work. Outside of that, I run a self-hosted infrastructure at home that I treat as an ongoing engineering project rather than a hobby that stays finished.
+IT Systems Engineering apprentice. Outside of that, I run a self-hosted infrastructure at home that I treat as an ongoing engineering project rather than a hobby that stays finished.
 
 ## Infrastructure
 
