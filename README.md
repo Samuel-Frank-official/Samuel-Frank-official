@@ -1,51 +1,30 @@
 # Samuel Frank
 
-**IT Systems Engineering Apprentice · Homelab Architect · Builder**
+IT systems apprentice in Austria. I build hardware and software for my own home, and I want to work in AI.
 
----
+**[Open my website and play with the house](https://samuel-frank-official.github.io)**
 
-## About
-
-IT Systems Engineering apprentice. Outside of that, I run a self-hosted infrastructure at home that I treat as an ongoing engineering project rather than a hobby that stays finished.
-
-## Infrastructure
-
-A Proxmox-based homelab running:
-
-```
-├── Home Assistant        smart home, solar inverter integration (Deye)
-├── Pi-hole v6             network-wide DNS filtering, custom blocklists
-├── Nextcloud + Immich     self-hosted storage & photo management
-├── Portainer              container management, GitOps
-├── n8n                    workflow automation
-├── Uptime Kuma            uptime monitoring
-└── Tailscale              remote access via subnet routing
-```
+[![A house cut open like a model in the evening, with solar panels, a 3D printer and a server in the cellar](https://samuel-frank-official.github.io/img/og.png)](https://samuel-frank-official.github.io)
 
 ## Projects
 
-- **Ephemeris** – self-hosted space dashboard: launches, ISS, space weather, rovers (Node, zero deps)
-- **Essens-Hub / Gesundheits-Hub** – local-only homelab apps (Docker, SQLite, Portainer GitOps)
-- **Lernzettel-Portal** – form + n8n workflow that generates study sheets as PDF
-- **Solar tracker** – single-axis tracker on Arduino Mega 2560 with MQTT → Home Assistant
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **Solar tracker** | Turns solar panels from east to west with the sun and reports to Home Assistant | Arduino Mega 2560, C++, MQTT |
+| **Sunrise alarm clock** | Fades from dark red to warm white over 30 minutes, then plays birdsong or rain | ESP32-S3, ESPHome |
+| **Ephemeris** | Self-hosted space dashboard with launches, ISS, space weather and rovers | Node.js without npm dependencies, three.js |
+| **Health data MCP server** | Lets an AI assistant read my fitness data, with permissions per data type | Python, MCP, OAuth |
+| **Essens-Hub** | Stores dishes and picks one when nobody can decide | Node.js, SQLite |
+| **Study sheet generator** | Turns a subject and topic into a printable study sheet. Connecting the language model is the last step | n8n, Node.js, WeasyPrint |
 
-*(most repos are private – homelab code)*
+Most of these repositories are private because they are part of my home setup.
 
-## Focus Areas
+## Homelab
 
-- **Networking & infrastructure** — subnetting, self-hosted services, remote access
-- **Embedded systems** — Arduino, sensor integration, hardware-software interfacing
-- **Automation & scripting** — Python, workflow automation
-- **Machine learning** — studying model architecture and transformers, working toward building my own
+A Proxmox server running Home Assistant, Pi-hole, Nextcloud, n8n, Uptime Kuma and Tailscale. Docker stacks are managed with Arcane.
 
-## Where I'm Headed
+## AI
 
-AI is what pulls me in the most right now. I'm working through the fundamentals of how models actually work, not just how to use them, with the long-term goal of building my own. It's the direction I want my career to move toward.
+I set up 17 AI agents, each with a job, its own tools and clear limits. They write much of the code for these projects. I decide what gets built and test it on the real hardware.
 
-## Currently Learning
-
-CS50's Introduction to Programming with Python, and going deeper into networking fundamentals as part of my formal training. Planning to do more certificates.
-
----
-
-*Building infrastructure, one container at a time.*
+I'm also learning how models work on the inside, and one day I want to build my own. Right now I'm working through CS50's Introduction to Programming with Python and going deeper into networking.
